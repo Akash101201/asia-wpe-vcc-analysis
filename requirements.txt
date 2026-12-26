@@ -1,0 +1,11 @@
+# Core scientific & econometric stack (tested on Python 3.9+)
+numpy>=2.0.0
+pandas>=2.2.0
+scipy>=1.13.0
+statsmodels>=0.14.0
+linearmodels>=6.0
+matplotlib>=3.9.0
+
+# Notebook environment
+jupyter>=1.0.0
+ipykernel>=6.0.0

@@ -1,0 +1,5 @@
+test,statistic,df,p_value,conclusion
+Hausman Test (RE vs FE),24.82258448021728,chi2(4),5.461537160866836e-05,Reject RE -> Use FE
+Pesaran CD Test (Cross-Sectional Dependence),-2.6780563505674126,"N(0,1)",0.007405075901916192,Strong CSD -> Use Driscoll-Kraay SEs
+Wooldridge Test (Panel AR(1) Serial Corr.),174.36739450529183,"F(1,41)",2.220446049250313e-16,Strong AR(1) -> Cluster SEs at Country
+Modified Wald Test (Groupwise Heterosked.),9986.215391595315,chi2(42),0.0,Heteroskedasticity Present -> Robust/Cluster SEs

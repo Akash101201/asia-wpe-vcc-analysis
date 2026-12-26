@@ -1,0 +1,11 @@
+model,variable,VIF
+Main (WPE + controls),WPE,1.5568688535836055
+Main (WPE + controls),soc,1.4506145083147102
+Main (WPE + controls),gov,2.8473196327115473
+Main (WPE + controls),eco,2.441789165626972
+Joint Components,WCL,3.3279936710234983
+Joint Components,WPCS,3.0417741738806923
+Joint Components,WPP,1.5884335100473532
+Joint Components,soc,1.476582779404066
+Joint Components,gov,2.972136036108389
+Joint Components,eco,2.5853448117044078
